@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bottons Studio</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="header">
+    <img src="{{ url_for('static', filename='modelos/entrada.jpg') }}" alt="Foto de Entrada">
+</div>
+<div class="main">
+    <h1>Bem-vindo ao Bottons Studio!</h1>
+    <p>Escolha e personalize seu button com os modelos da JacklaineAteliê ou com suas próprias fotos.</p>
+    <a href="{{ url_for('personalizar') }}"><button class="button-personalizar">Personalize o modelo do seu button</button></a>
+</div>
+<div class="footer">
+    Feito com ❤️ — entregue por JacklaineAteliê
+</div>
+</body>
+</html>

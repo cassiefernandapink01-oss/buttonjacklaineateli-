@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personalize seu Button</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Modelos da JacklaineAteliê</h2>
+    <div class="galeria">
+        {% for modelo in modelos %}
+            <img src="{{ url_for('static', filename='modelos/' + modelo) }}" class="miniatura">
+        {% endfor %}
+    </div>
+
+    <h2>Envie sua foto</h2>
+    <form class="upload-form" method="POST" enctype="multipart/form-data">
+        <input type="text" name="nome_cliente" placeholder="Digite seu nome" required><br>
+        <input type="file" name="foto" required><br>
+        <button type="submit">Enviar sua foto</button>
+    </form>
+
+    <h2>Suas fotos enviadas</h2>
+    <div class="galeria">
+        {% for foto in uploads %}
+            <img src="{{ url_for('static', filename='uploads/' + foto) }}" class="miniatura">
+        {% endfor %}
+    </div>
+</div>
+</body>
+</html>
